@@ -7,14 +7,14 @@ import type { MonthlyPlan, ScheduleDay, SquadMember } from '../types';
  */
 export const SQUAD_INFO = {
   campName: '特种兵训练营',
-  unit: '示例连 · 示例排 · 示例班',
-  className: '先锋小队',
-  fullName: '行动拿下大结果',
+  unit: '1连4排2班',
+  className: '汉江突击队',
+  fullName: '汉江为名，行胜于言；声声落地，步步向前。',
   instructor: '排教官',
   commander: '主讲导师',
   chiefCommander: '总督导',
   /** 生成随机个人登录 KEY 时的前缀，例如 CAMP-7K4M9Q（建议改为你班简称大写字母） */
-  keyPrefix: 'CAMP',
+  keyPrefix: 'HJTJD',
   /** 本地存储命名空间前缀（多个班部署在同一域名子路径时防止缓存冲突） */
   storagePrefix: 'sf_camp',
   /** 班标图片路径（默认使用 public/logo.svg，可替换为 public/logo.png） */
