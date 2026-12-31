@@ -1,11 +1,11 @@
-const CACHE_NAME = 'sf-camp-workbench-v1';
+const CACHE_NAME = 'sf-camp-workbench-v2';
 const STATIC_ASSETS = [
   '/',
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
   '/apple-touch-icon.png',
-  '/logo.svg',
+  '/logo.png',
 ];
 
 self.addEventListener('install', (event) => {
